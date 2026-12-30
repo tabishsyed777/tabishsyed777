@@ -9,6 +9,21 @@
 
 ---
 
+## Featured work
+
+- **[Orrislate](https://orrislate.pages.dev/demo.html)** — A ₹98,000 payout lands ₹7.50 short. Trace the difference to a fee slip, then see why a missing statement leaves the next case open.
+- **[Roundwise](https://github.com/tabishsyed777/roundwise)** — Practice 150 questions across ten engineering roles. Compare your reasoning with a worked answer, then tackle a follow-up.
+- **GitMeHired · private source** — Connect a job requirement to a project you built. Inspect the evidence, identify a skill gap and draft an introduction you can edit.
+- **[SnapSort](https://github.com/tabishsyed777/SnapSort-)** — Find a screenshot by a phrase inside it. Local OCR makes the text searchable, and a rename history lets you restore the original filename.
+
+### Engineering labs
+
+- **[GPU Queue Manager](https://github.com/tabishsyed777/gpu-queue-manager)** — Replay the same workloads under two schedulers and see when a batch job pauses to make room for another job.
+- **[Invoice Matchroom](https://github.com/tabishsyed777/invoice-matchroom)** — Check a supplier invoice against two partial deliveries and prior bills before deciding how many units to approve.
+- **[Agent Escalation Inbox](https://github.com/tabishsyed777/agent-escalation-inbox)** — Follow a refund exception from a paused workflow through human review and a verified restart.
+- **[Factory Vision Station](https://github.com/tabishsyed777/factory-vision-station)** — Inspect synthetic factory frames and see which uncertain predictions need a second look from a person.
+- **[Shadow Model Gateway](https://github.com/tabishsyed777/shadow-model-gateway)** — Compare two providers on the same requests while only the primary model answers the caller.
+
 ## About me
 
 <img align="right" alt="Animated developer working at a TABZ-branded laptop" width="230" src="https://raw.githubusercontent.com/tabishsyed777/tabishsyed777/main/assets/tabz-coding.gif" />
@@ -22,16 +37,6 @@ I use AI tools for ideation, coding, debugging, testing, documentation, and GitH
 | AI systems, cloud fundamentals, MLOps, and reliable product engineering | Taking an idea from a rough concept to a runnable, documented prototype |
 | 🎯 Focus | 🌱 Growth mindset |
 | Useful systems, measurable behavior, and honest engineering trade-offs | Learning in public by building, testing, and improving |
-
-## Featured work
-
-| Project | What it demonstrates |
-|---|---|
-| [TrajectoryForge](https://github.com/tabishsyed777/TrajectoryForge) | Turns synthetic agent failures into inspectable task contracts, reward specifications, and replay evidence. |
-| [TaskFoundry](https://github.com/tabishsyed777/Tabz-task-foundry-) | Compiles Python data-pipeline repair tasks with held-out cases, Docker grading, and Harbor export. |
-| [SpotPilot](https://github.com/tabishsyed777/Spot-Pilot) | A reproducible RL simulation for cloud scheduling, checkpointing, spending limits, and audit trails. |
-| [MigrationGym](https://github.com/tabishsyed777/Migration-gym-RL-) | A custom RL environment for staged SQLite migrations with an independent outcome verifier. |
-| [Prompt Injection Harness](https://github.com/tabishsyed777/prompt-injection-harness-by-tabz) | A safe, local simulator for testing tool-using LLM behavior against prompt-injection fixtures. |
 
 ## TABZ Toolkit
 
