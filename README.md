@@ -9,12 +9,34 @@
 
 ---
 
-## Featured work
+## Featured work · 10 live websites
 
-- **[Orrislate](https://orrislate.pages.dev/demo.html)** — A ₹98,000 payout lands ₹7.50 short. Trace the difference to a fee slip, then see why a missing statement leaves the next case open.
-- **[Roundwise](https://tabishsyed777.github.io/roundwise/) · [source](https://github.com/tabishsyed777/roundwise)** — Practice 150 questions across ten engineering roles. Compare your reasoning with a worked answer, then tackle a follow-up.
-- **[GitMeHired](https://gitmehired.pages.dev/)** — Connect a job requirement to a project you built. Inspect the evidence, identify a skill gap and draft an introduction you can edit.
-- **[SnapSort](https://getsnapsort.pages.dev/) · [source](https://github.com/tabishsyed777/SnapSort-)** — Find a screenshot by a phrase inside it. Local OCR makes the text searchable, and a rename history lets you restore the original filename.
+Select a preview to open the site.
+
+### Products
+
+| Preview | What you can try |
+| --- | --- |
+| [<img src="assets/showcase/orrislate-site.png" width="245" alt="Open Orrislate" />](https://orrislate.pages.dev/) | **[Orrislate](https://orrislate.pages.dev/)** · [Source](https://github.com/tabishsyed777/orrislate-site)<br><br>Trace a ₹7.50 shortfall from a bank deposit back to the original payout. |
+| [<img src="assets/showcase/roundwise.png" width="245" alt="Open Roundwise" />](https://tabishsyed777.github.io/roundwise/) | **[Roundwise](https://tabishsyed777.github.io/roundwise/)** · [Source](https://github.com/tabishsyed777/roundwise)<br><br>Practise 150 interview questions across ten engineering roles and compare worked answers. |
+| [<img src="assets/showcase/gitmehired.png" width="245" alt="Open GitMeHired" />](https://gitmehired.pages.dev/) | **[GitMeHired](https://gitmehired.pages.dev/)**<br><br>See which of your projects support a job application and where your skills fall short. |
+| [<img src="assets/showcase/SnapSort-.png" width="245" alt="Open SnapSort" />](https://getsnapsort.pages.dev/) | **[SnapSort](https://getsnapsort.pages.dev/)** · [Source](https://github.com/tabishsyed777/SnapSort-)<br><br>Search screenshots by the words inside them with on-device OCR. Mac preview. |
+
+### AI and industrial tools
+
+| Preview | What you can try |
+| --- | --- |
+| [<img src="assets/showcase/datagenesis.png" width="245" alt="Open DataGenesis" />](https://tabishsyed777.github.io/datagenesis/) | **[DataGenesis](https://tabishsyed777.github.io/datagenesis/)** · [Source](https://github.com/tabishsyed777/datagenesis)<br><br>Inspect a synthetic steel defect alongside its pixel mask and review detector results. |
+| [<img src="assets/showcase/autonomous-intelligence-lab.png" width="245" alt="Open Autonomous Intelligence Lab" />](https://tabishsyed777.github.io/autonomous-intelligence-lab/) | **[Autonomous Intelligence Lab](https://tabishsyed777.github.io/autonomous-intelligence-lab/)** · [Source](https://github.com/tabishsyed777/autonomous-intelligence-lab)<br><br>Follow a simulated AI team as it weighs an extra $800 in ad spending against inventory and cash flow. |
+| [<img src="assets/showcase/AI-website-testing-agent.png" width="245" alt="Open Pathfinder" />](https://tabishsyed777.github.io/AI-website-testing-agent/) | **[Pathfinder](https://tabishsyed777.github.io/AI-website-testing-agent/)** · [Source](https://github.com/tabishsyed777/AI-website-testing-agent)<br><br>Walk through a sample checkout and discover why eight passing steps can still leave a customer unable to pay. |
+| [<img src="assets/showcase/RoboOps-Copilo.png" width="245" alt="Open RoboOps Copilot" />](https://tabishsyed777.github.io/RoboOps-Copilo/) | **[RoboOps Copilot](https://tabishsyed777.github.io/RoboOps-Copilo/)** · [Source](https://github.com/tabishsyed777/RoboOps-Copilo)<br><br>Investigate a simulated factory stoppage using machine status and maintenance procedures. |
+
+### Operations simulations
+
+| Preview | What you can try |
+| --- | --- |
+| [<img src="assets/showcase/SettleSight-settlement.png" width="245" alt="Open SettleSight" />](https://tabishsyed777.github.io/SettleSight-settlement/) | **[SettleSight](https://tabishsyed777.github.io/SettleSight-settlement/)** · [Source](https://github.com/tabishsyed777/SettleSight-settlement)<br><br>Explore a synthetic trade queue, inspect settlement risks and compare cash scenarios. |
+| [<img src="assets/showcase/Aegis-EM-local.png" width="245" alt="Open Aegis EM" />](https://tabishsyed777.github.io/Aegis-EM-local/) | **[Aegis EM](https://tabishsyed777.github.io/Aegis-EM-local/)** · [Source](https://github.com/tabishsyed777/Aegis-EM-local)<br><br>Rehearse a Mumbai incident response from the initial report to a draft alert in a simulation. |
 
 ### Engineering labs
 
