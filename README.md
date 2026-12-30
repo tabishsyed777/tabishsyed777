@@ -12,9 +12,9 @@
 ## Featured work
 
 - **[Orrislate](https://orrislate.pages.dev/demo.html)** — A ₹98,000 payout lands ₹7.50 short. Trace the difference to a fee slip, then see why a missing statement leaves the next case open.
-- **[Roundwise](https://github.com/tabishsyed777/roundwise)** — Practice 150 questions across ten engineering roles. Compare your reasoning with a worked answer, then tackle a follow-up.
-- **GitMeHired · private source** — Connect a job requirement to a project you built. Inspect the evidence, identify a skill gap and draft an introduction you can edit.
-- **[SnapSort](https://github.com/tabishsyed777/SnapSort-)** — Find a screenshot by a phrase inside it. Local OCR makes the text searchable, and a rename history lets you restore the original filename.
+- **[Roundwise](https://tabishsyed777.github.io/roundwise/) · [source](https://github.com/tabishsyed777/roundwise)** — Practice 150 questions across ten engineering roles. Compare your reasoning with a worked answer, then tackle a follow-up.
+- **[GitMeHired](https://gitmehired.pages.dev/)** — Connect a job requirement to a project you built. Inspect the evidence, identify a skill gap and draft an introduction you can edit.
+- **[SnapSort](https://getsnapsort.pages.dev/) · [source](https://github.com/tabishsyed777/SnapSort-)** — Find a screenshot by a phrase inside it. Local OCR makes the text searchable, and a rename history lets you restore the original filename.
 
 ### Engineering labs
 
